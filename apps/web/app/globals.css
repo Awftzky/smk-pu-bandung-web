@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand: #f97316;
+  --color-brand-text: #c2410c;
+  --color-brand-on-dark: #fb923c;
+  --color-on-brand: #020617;
+}
+
+@theme inline {
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+}
+
+@utility section-shell {
+  @apply mx-auto w-[calc(100%_-_2.5rem)] max-w-[1376px] sm:w-[calc(100%_-_4rem)];
+}
+
+@utility eyebrow {
+  @apply text-[0.72rem]/[1.2] font-extrabold tracking-[0.16em] text-brand-text uppercase;
+}
